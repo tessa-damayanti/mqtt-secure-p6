@@ -1,0 +1,3 @@
+const MQTT_URL  = "ws://ISI_IP_BROKER:9001";
+const MQTT_USER = "ISI_USER";
+const MQTT_PASS = "ISI_PASSWORD";
