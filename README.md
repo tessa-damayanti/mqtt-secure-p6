@@ -25,4 +25,4 @@ berautentikasi username/password. Tugas Mandiri Mata Kuliah Pilihan 1 (IoT).
 - Bukti: akses tanpa kredensial ditolak (`Connection Refused: not authorised`), dengan kredensial berhasil.
 
 ## Video demo
-(tempel link video di sini setelah diunggah)
+https://drive.google.com/file/d/1K9X24fMKfI9hqgMnkwFiM2Afm8sSnG9O/view?usp=sharing
